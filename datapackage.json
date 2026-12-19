@@ -131,7 +131,9 @@
             },
             "axis": {
               "title": "Unicode version",
-              "labelAngle": 0
+              "labelAngle": -90,
+              "labelAlign": "right",
+              "labelBaseline": "middle"
             }
           },
           "y": {
