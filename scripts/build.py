@@ -22,7 +22,7 @@ def main():
         code, num, en, fr, pva, ver, date = [x.strip() for x in line.split(";")]
         assert re.fullmatch(r"[A-Z][a-z]{3}", code) and re.fullmatch(r"\d{3}", num), line
         assert re.fullmatch(r"(\d+\.\d+)?", ver) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", date), line
-        kind = ("special" if code[0] in "QZ" else "alias" if "alias for" in en.lower()
+        kind = ("special" if code[0] == "Q" or (code[0] == "Z" and pva in ("", "Inherited", "Common", "Unknown")) else "alias" if "alias for" in en.lower()
                 else "variant" if "variant" in en.lower() else "script")
         rows.append([code, num, en, fr, kind, pva, ver, date])
     assert len(rows) > 200 and len({r[0] for r in rows}) == len(rows), len(rows)
