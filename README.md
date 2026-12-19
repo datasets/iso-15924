@@ -1,0 +1,20 @@
+169 of the 201 writing systems with an ISO 15924 code are now in Unicode, the standard that lets computers store and display text. Only 24 of them were in Unicode 1.1 in 1993; the rest arrived over the following three decades, 23 in one release, Unicode 7.0, in 2014. 32 coded scripts are still not encoded, among them Mayan hieroglyphs, the Indus script and Rongorongo, as well as invented ones such as Tolkien's Tengwar and Klingon. This dataset lists every ISO 15924 code, the four-letter tags such as Latn, Cyrl and Arab used in language tags and fonts, with the Unicode version that first encoded each script.
+
+## What stands out
+
+- **Unicode keeps adding scripts**: version 16.0, released in 2024, encoded seven, including Garay, Kirat Rai and Tulu-Tigalari.
+- **Some codes are not scripts at all**: Zmth is mathematical notation, Zsye emoji, Zxxx unwritten languages, and Jpan stands for the mix of Han, Hiragana and Katakana used in Japanese.
+
+## Data
+
+- `data/scripts.csv`: one row per ISO 15924 code: the four-letter code and three-digit number, English and French names, what kind of code it is (script, variant, alias for a combination, or special), the alias used in Unicode's character database, the Unicode version that first encoded the script, and the date of the entry's latest change.
+
+The `kind` column is derived here from the code and name: codes starting with Q or Z are special, names saying "alias for" are aliases and names saying "variant" are variants. Counts of scripts above use only rows of kind "script". Unicode 1.1, the first version after Unicode merged with ISO 10646, is where the registry starts its versions.
+
+## Source and licence
+
+Unicode, Inc., as [ISO 15924 Registration Authority](https://www.unicode.org/iso15924/), from its [code list](https://www.unicode.org/iso15924/iso15924.txt). Unicode data files are under the [Unicode License v3](https://www.unicode.org/license.txt), a permissive licence that allows copying and redistribution with the copyright notice; this package keeps that licence. Please credit the ISO 15924 Registration Authority.
+
+## Upkeep
+
+Updated monthly. A GitHub Actions job reads the registry each month, rebuilds the file with `python3 scripts/build.py`, runs a data check (no empty, shrunken or reshaped files) and commits to the main branch if it passes. New codes usually arrive with new Unicode versions.

@@ -1,0 +1,158 @@
+{
+  "name": "iso-15924",
+  "title": "ISO 15924 Codes for Writing Systems (Scripts)",
+  "description": "169 of the world's 201 coded writing systems are now in Unicode, the standard that lets computers display text; only 24 were in its first version, and 32, from Mayan hieroglyphs to Rongorongo, are still waiting. Every ISO 15924 script code (such as Latn, Cyrl, Arab), with English and French names, the Unicode property alias and the Unicode version that first encoded the script, from the registration authority. Updated monthly.",
+  "licenses": [
+    {
+      "name": "Unicode-3.0",
+      "path": "https://www.unicode.org/license.txt",
+      "title": "Unicode License v3 (Unicode, Inc. is the ISO 15924 registration authority; terms at unicode.org/copyright.html)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISO 15924 Registration Authority (Unicode, Inc.), Codes for the representation of names of scripts",
+      "path": "https://www.unicode.org/iso15924/"
+    },
+    {
+      "title": "iso15924.txt",
+      "path": "https://www.unicode.org/iso15924/iso15924.txt"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "scripts",
+      "path": "data/scripts.csv",
+      "title": "ISO 15924 script codes",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "code"
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Four-letter ISO 15924 code, first letter capital (e.g. Latn)."
+          },
+          {
+            "name": "number",
+            "type": "string",
+            "description": "Three-digit ISO 15924 number, kept as text to keep leading zeros."
+          },
+          {
+            "name": "english_name",
+            "type": "string",
+            "description": "English name."
+          },
+          {
+            "name": "french_name",
+            "type": "string",
+            "description": "French name."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "script; variant (a style of a script, such as Fraktur Latin); alias (a code for a combination of scripts, such as Jpan); or special (codes Q… for private use and Z… for symbols, notation and undetermined or uncoded text). Derived from the code and name."
+          },
+          {
+            "name": "unicode_alias",
+            "type": "string",
+            "description": "Script property value alias used in the Unicode Character Database (e.g. Latin); blank if none."
+          },
+          {
+            "name": "unicode_version",
+            "type": "string",
+            "description": "Version of Unicode that first encoded the script, e.g. 1.1 or 16.0; blank if not encoded."
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the entry's latest change in the ISO 15924 registry."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-version",
+      "title": "Most writing systems in Unicode were added after its first version",
+      "description": "Number of scripts (variants, aliases and special codes excluded) first encoded in each version of Unicode, from the ISO 15924 registry.",
+      "resources": [
+        "scripts"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 300,
+        "transform": [
+          {
+            "filter": "datum.kind == 'script' && datum.unicode_version != null && datum.unicode_version !== ''"
+          },
+          {
+            "calculate": "'' + datum.unicode_version",
+            "as": "v"
+          },
+          {
+            "calculate": "toNumber(split(datum.v, '.')[0]) * 100 + toNumber(split(datum.v, '.')[1])",
+            "as": "order"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "v",
+              "order"
+            ]
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "v",
+            "type": "ordinal",
+            "sort": {
+              "field": "order"
+            },
+            "axis": {
+              "title": "Unicode version",
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Scripts first encoded"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "v",
+              "title": "Unicode version"
+            },
+            {
+              "field": "n",
+              "title": "Scripts"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
