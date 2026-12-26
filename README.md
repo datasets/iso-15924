@@ -11,7 +11,7 @@ Nearly nine in ten of the 202 writing systems with an ISO 15924 code are now in 
 
 The `kind` column is derived here from the code and name: codes starting with Q, and Z codes other than Zanb (Zanabazar Square, a real script), are special, names saying "alias for" are aliases and names saying "variant" are variants. Counts of scripts above use only rows of kind "script". Unicode 1.1, the first version after Unicode merged with ISO 10646, is where the registry starts its versions.
 
-The registry can lag behind Unicode: in December 2026 it still gave no version for the seven scripts added in Unicode 17.0 and 18.0. Where it gives none, the alias and version here come from the [Unicode Character Database](https://www.unicode.org/Public/UCD/latest/ucd/).
+The registry can lag behind Unicode: in December 2026 it still gave no version for the seven scripts added in Unicode 17.0 and 18.0. Where it gives none for a script, the alias and version here come from the [Unicode Character Database](https://www.unicode.org/Public/UCD/latest/ucd/).
 
 ## Source and licence
 
