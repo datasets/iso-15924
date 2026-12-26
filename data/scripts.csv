@@ -13,7 +13,7 @@ Bamu,435,Bamum,bamoum,script,Bamum,5.2,2009-06-01
 Bass,259,Bassa Vah,bassa,script,Bassa_Vah,7.0,2014-11-15
 Batk,365,Batak,batak,script,Batak,6.0,2010-07-23
 Beng,325,Bengali (Bangla),bengalî (bangla),script,Bengali,1.1,2016-12-05
-Berf,258,Beria Erfe,beria erfe,script,,,2025-01-06
+Berf,258,Beria Erfe,beria erfe,script,Beria_Erfe,17.0,2025-01-06
 Bhks,334,Bhaiksuki,bhaïksukî,script,Bhaiksuki,9.0,2016-12-05
 Blis,550,Blissymbols,symboles Bliss,script,,,2004-05-01
 Bopo,285,Bopomofo,bopomofo,script,Bopomofo,1.1,2004-05-01
@@ -77,7 +77,7 @@ Ital,210,"Old Italic (Etruscan, Oscan, etc.)","ancien italique (étrusque, osque
 Jamo,284,Jamo (alias for Jamo subset of Hangul),jamo (alias pour le sous-ensemble jamo du hangûl),alias,,1.1,2016-01-19
 Java,361,Javanese,javanais,script,Javanese,5.2,2009-06-01
 Jpan,413,Japanese (alias for Han + Hiragana + Katakana),japonais (alias pour han + hiragana + katakana),alias,,1.1,2006-06-21
-Jurc,510,Jurchen,jurchen,script,,,2010-12-21
+Jurc,510,Jurchen,jurchen,script,Jurchen,18.0,2010-12-21
 Kali,357,Kayah Li,kayah li,script,Kayah_Li,5.1,2007-07-02
 Kana,411,Katakana,katakana,script,Katakana,1.1,2004-05-01
 Kawi,368,Kawi,kawi,script,Kawi,15.0,2021-12-03
@@ -142,7 +142,7 @@ Osma,260,Osmanya,osmanais,script,Osmanya,4.0,2004-05-01
 Ougr,143,Old Uyghur,ancien ouïgour,script,Old_Uyghur,14.0,2021-01-25
 Palm,126,Palmyrene,palmyrénien,script,Palmyrene,7.0,2014-11-15
 Pauc,263,Pau Cin Hau,paou chin haou,script,Pau_Cin_Hau,7.0,2014-11-15
-Pcun,015,Proto-Cuneiform,proto-cunéiforme,script,,,2021-01-25
+Pcun,015,Proto-Cuneiform,proto-cunéiforme,script,Proto_Cuneiform,18.0,2021-01-25
 Pelm,016,Proto-Elamite,proto-élamite,script,,,2021-01-25
 Perm,227,Old Permic,ancien permien,script,Old_Permic,7.0,2014-11-15
 Phag,331,Phags-pa,’phags pa,script,Phags_Pa,5.0,2006-10-10
@@ -165,13 +165,13 @@ Samr,123,Samaritan,samaritain,script,Samaritan,5.2,2009-06-01
 Sara,292,Sarati,sarati,script,,,2004-05-29
 Sarb,105,Old South Arabian,"sud-arabique, himyarite",script,Old_South_Arabian,5.2,2009-06-01
 Saur,344,Saurashtra,saurachtra,script,Saurashtra,5.1,2007-07-02
-Seal,590,(Small) Seal,sigillaire,script,,,2025-04-24
+Seal,590,(Small) Seal,sigillaire,script,Seal,18.0,2025-04-24
 Sgnw,095,SignWriting,"SignÉcriture, SignWriting",script,SignWriting,8.0,2015-07-07
 Shaw,281,Shavian (Shaw),shavien (Shaw),script,Shavian,4.0,2004-05-01
 Shrd,319,"Sharada, Śāradā","charada, shard",script,Sharada,6.1,2012-02-06
 Shui,530,Shuishu,shuishu,script,,,2017-07-26
 Sidd,302,"Siddham, Siddhaṃ, Siddhamātṛkā",siddham,script,Siddham,7.0,2014-11-15
-Sidt,180,Sidetic,sidétique,script,,,2023-09-12
+Sidt,180,Sidetic,sidétique,script,Sidetic,17.0,2023-09-12
 Sind,318,"Khudawadi, Sindhi","khoudawadî, sindhî",script,Khudawadi,7.0,2014-11-15
 Sinh,348,Sinhala,singhalais,script,Sinhala,3.0,2004-05-01
 Sogd,141,Sogdian,sogdien,script,Sogdian,11.0,2017-11-21
@@ -192,7 +192,7 @@ Talu,354,New Tai Lue,nouveau taï-lue,script,New_Tai_Lue,4.1,2006-06-21
 Taml,346,Tamil,tamoul,script,Tamil,1.1,2004-05-01
 Tang,520,Tangut,tangoute,script,Tangut,9.0,2016-12-05
 Tavt,359,Tai Viet,taï viêt,script,Tai_Viet,5.2,2009-06-01
-Tayo,380,Tai Yo,taï yo,script,,,2023-09-12
+Tayo,380,Tai Yo,taï yo,script,Tai_Yo,17.0,2023-09-12
 Telu,340,Telugu,télougou,script,Telugu,1.1,2004-05-01
 Teng,290,Tengwar,tengwar,script,,,2004-05-01
 Tfng,120,Tifinagh (Berber),tifinagh (berbère),script,Tifinagh,4.1,2006-06-21
@@ -203,7 +203,7 @@ Tibt,330,Tibetan,tibétain,script,Tibetan,2.0,2004-05-01
 Tirh,326,Tirhuta,tirhouta,script,Tirhuta,7.0,2014-11-15
 Tnsa,275,Tangsa,tangsa,script,Tangsa,14.0,2021-02-17
 Todr,229,Todhri,todhri,script,Todhri,16.0,2023-09-12
-Tols,299,Tolong Siki,tolong siki,script,,,2023-09-12
+Tols,299,Tolong Siki,tolong siki,script,Tolong_Siki,17.0,2023-09-12
 Toto,294,Toto,toto,script,Toto,14.0,2020-04-16
 Tutg,341,Tulu-Tigalari,tulu-tigalari,script,Tulu_Tigalari,16.0,2023-09-12
 Ugar,040,Ugaritic,ougaritique,script,Ugaritic,4.0,2004-05-01

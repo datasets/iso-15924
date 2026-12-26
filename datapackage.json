@@ -1,7 +1,7 @@
 {
   "name": "iso-15924",
   "title": "ISO 15924 Codes for Writing Systems (Scripts)",
-  "description": "170 of the world's 202 coded writing systems are now in Unicode, the standard that lets computers display text; only 24 were in Unicode 1.1, the first version the registry records, and 32, from Mayan hieroglyphs to Rongorongo, are still waiting. Every ISO 15924 script code (such as Latn, Cyrl, Arab), with English and French names, the Unicode property alias and the Unicode version that first encoded the script, from the registration authority. Updated monthly.",
+  "description": "Nearly nine in ten of the world's 202 coded writing systems are now in Unicode, the standard that lets computers display text; only 24 were in Unicode 1.1, the first version the registry records, and about 25, from Mayan hieroglyphs to Rongorongo, are still waiting. Every ISO 15924 script code (such as Latn, Cyrl, Arab), with English and French names, the Unicode property alias and the Unicode version that first encoded the script, from the registration authority. Updated monthly.",
   "licenses": [
     {
       "name": "Unicode-3.0",
@@ -17,6 +17,10 @@
     {
       "title": "iso15924.txt",
       "path": "https://www.unicode.org/iso15924/iso15924.txt"
+    },
+    {
+      "title": "Unicode Character Database (aliases and versions of scripts newer than the registry's entries)",
+      "path": "https://www.unicode.org/Public/UCD/latest/ucd/"
     }
   ],
   "upkeep": {
@@ -85,7 +89,7 @@
     {
       "name": "by-version",
       "title": "Most writing systems in Unicode were added after Unicode 1.1",
-      "description": "Number of scripts (variants, aliases and special codes excluded) first encoded in each version of Unicode, from the ISO 15924 registry.",
+      "description": "Number of scripts (variants, aliases and special codes excluded) first encoded in each version of Unicode, from the ISO 15924 registry and, for the newest versions, the Unicode Character Database.",
       "resources": [
         "scripts"
       ],
